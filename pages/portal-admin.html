@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>Admin Portal - Hill-Top Academy International</title>
+    <title>Admin Portal - Discipline Child International School</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="../css/style.css" />
   </head>
@@ -10,10 +10,12 @@
 
     <!-- Header / Navigation - Overlay Style for Portal Pages -->
     <header class="site-header is-internal" id="mainHeader">
-      <div class="logo">
-        <!-- TODO: Add crest image when available: assets/images/crest.png or images/crest.png -->
-        <span class="logo-text">Hill-Top Academy</span>
-        <span class="logo-subtitle">International</span>
+            <div class="logo">
+        <img src="../assets/images/logo.png" alt="Discipline Child International School" class="logo-img" />
+        <div class="logo-wordmark">
+          <span class="logo-text">Discipline Child</span>
+          <span class="logo-subtitle">International School</span>
+        </div>
       </div>
 
       <nav class="main-nav">
@@ -213,7 +215,7 @@
               <div class="card-header">
                 <h3 class="card-title">📋 Pending Approvals</h3>
                 <span class="badge-count">5</span>
-              </div>
+        </div>
               <div class="pending-list">
                 <div class="pending-item">
                   <span class="pending-icon">📝</span>
@@ -275,7 +277,7 @@
               <div class="card-header">
                 <h3 class="card-title">💳 Fee Reminder System</h3>
                 <span class="badge-count warning">3</span>
-              </div>
+        </div>
               <div class="fee-reminder-list">
                 <div class="fee-reminder-item">
                   <div class="fee-info">
@@ -319,7 +321,7 @@
               >
                 <div><strong>Emma Johnson</strong> • Grade 7B</div>
                 <span class="stat-badge excellent">Active</span>
-              </div>
+        </div>
               <div
                 style="
                   display: flex;
@@ -331,7 +333,7 @@
               >
                 <div><strong>Michael Brown</strong> • Grade 8A</div>
                 <span class="stat-badge excellent">Active</span>
-              </div>
+        </div>
               <div
                 style="
                   display: flex;
@@ -343,7 +345,7 @@
               >
                 <div><strong>Sarah Davis</strong> • Grade 6C</div>
                 <span class="stat-badge excellent">Active</span>
-              </div>
+        </div>
             </div>
           </div>
         </section>
@@ -371,7 +373,7 @@
               >
                 <div><strong>Dr. Michael Chen</strong> • Principal</div>
                 <span class="stat-badge excellent">Active</span>
-              </div>
+        </div>
               <div
                 style="
                   display: flex;
@@ -385,7 +387,7 @@
                   <strong>Ms. Patricia Williams</strong> • Grade 7B Teacher
                 </div>
                 <span class="stat-badge excellent">Active</span>
-              </div>
+        </div>
               <div
                 style="
                   display: flex;
@@ -397,7 +399,7 @@
               >
                 <div><strong>Mr. Kofi Mensah</strong> • Mathematics Head</div>
                 <span class="stat-badge excellent">Active</span>
-              </div>
+        </div>
             </div>
           </div>
         </section>
@@ -424,11 +426,11 @@
                 style="
                   text-align: center;
                   padding: 20px;
-                  background: rgba(76, 175, 80, 0.1);
+                  background: rgba(var(--secondary-rgb), 0.12);
                   border-radius: 10px;
                 "
               >
-                <div style="font-size: 2rem; font-weight: 700; color: #4caf50">
+                <div style="font-size: 2rem; font-weight: 700; color: var(--secondary)">
                   35%
                 </div>
                 <div style="font-size: 0.85rem; color: var(--text-medium)">
@@ -439,11 +441,13 @@
                 style="
                   text-align: center;
                   padding: 20px;
-                  background: rgba(33, 150, 243, 0.1);
+                  background: rgba(var(--secondary-rgb), 0.12);
                   border-radius: 10px;
                 "
               >
-                <div style="font-size: 2rem; font-weight: 700; color: #2196f3">
+                <div
+                  style="font-size: 2rem; font-weight: 700; color: var(--secondary)"
+                >
                   30%
                 </div>
                 <div style="font-size: 0.85rem; color: var(--text-medium)">
@@ -454,11 +458,11 @@
                 style="
                   text-align: center;
                   padding: 20px;
-                  background: rgba(255, 152, 0, 0.1);
+                  background: rgba(var(--accent-rgb), 0.18);
                   border-radius: 10px;
                 "
               >
-                <div style="font-size: 2rem; font-weight: 700; color: #ff9800">
+                <div style="font-size: 2rem; font-weight: 700; color: var(--secondary)">
                   20%
                 </div>
                 <div style="font-size: 0.85rem; color: var(--text-medium)">
@@ -469,11 +473,13 @@
                 style="
                   text-align: center;
                   padding: 20px;
-                  background: rgba(244, 67, 54, 0.1);
+                  background: rgba(var(--primary-rgb), 0.12);
                   border-radius: 10px;
                 "
               >
-                <div style="font-size: 2rem; font-weight: 700; color: #f44336">
+                <div
+                  style="font-size: 2rem; font-weight: 700; color: var(--primary-2)"
+                >
                   15%
                 </div>
                 <div style="font-size: 0.85rem; color: var(--text-medium)">
@@ -519,7 +525,7 @@
                   "
                 >
                   <span>Pending Review</span>
-                  <strong style="color: #ff9800">45</strong>
+                  <strong style="color: var(--secondary)">45</strong>
                 </div>
                 <div
                   style="
@@ -531,7 +537,7 @@
                   "
                 >
                   <span>Approved</span>
-                  <strong style="color: #4caf50">89</strong>
+                  <strong style="color: var(--secondary)">89</strong>
                 </div>
                 <div
                   style="
@@ -543,7 +549,7 @@
                   "
                 >
                   <span>Rejected</span>
-                  <strong style="color: #f44336">22</strong>
+                  <strong style="color: var(--primary-2)">22</strong>
                 </div>
               </div>
             </div>
@@ -558,7 +564,7 @@
                     padding: 15px;
                     background: var(--bg-light);
                     border-radius: 8px;
-                    border-left: 4px solid #ff9800;
+                    border-left: 4px solid var(--secondary);
                   "
                 >
                   <strong>James Wilson</strong> • Grade 6<br />
@@ -571,7 +577,7 @@
                     padding: 15px;
                     background: var(--bg-light);
                     border-radius: 8px;
-                    border-left: 4px solid #4caf50;
+                    border-left: 4px solid var(--secondary);
                   "
                 >
                   <strong>Sofia Martinez</strong> • Grade 3<br />
@@ -584,7 +590,7 @@
                     padding: 15px;
                     background: var(--bg-light);
                     border-radius: 8px;
-                    border-left: 4px solid #2196f3;
+                    border-left: 4px solid var(--secondary);
                   "
                 >
                   <strong>David Kim</strong> • Grade 9<br />
@@ -615,12 +621,12 @@
                     display: flex;
                     justify-content: space-between;
                     padding: 15px;
-                    background: rgba(76, 175, 80, 0.1);
+                    background: rgba(var(--secondary-rgb), 0.12);
                     border-radius: 10px;
                   "
                 >
                   <span>Monthly Revenue</span>
-                  <strong style="color: #4caf50; font-size: 1.2rem"
+                  <strong style="color: var(--secondary); font-size: 1.2rem"
                     >₵1.45M</strong
                   >
                 </div>
@@ -634,7 +640,7 @@
                   "
                 >
                   <span>Outstanding Fees</span>
-                  <strong style="color: #ff9800">₵197,250</strong>
+                  <strong style="color: var(--secondary)">₵197,250</strong>
                 </div>
                 <div
                   style="
@@ -747,7 +753,7 @@
                 <div class="event-date-small">
                   <span class="date">15</span>
                   <span class="month">FEB</span>
-                </div>
+        </div>
                 <div class="event-info-small">
                   <h5>Parent-Teacher Conferences</h5>
                   <p>120 appointments scheduled</p>
@@ -757,7 +763,7 @@
                 <div class="event-date-small">
                   <span class="date">22</span>
                   <span class="month">FEB</span>
-                </div>
+        </div>
                 <div class="event-info-small">
                   <h5>Science Fair Exhibition</h5>
                   <p>45 projects registered</p>
@@ -767,7 +773,7 @@
                 <div class="event-date-small">
                   <span class="date">01</span>
                   <span class="month">MAR</span>
-                </div>
+        </div>
                 <div class="event-info-small">
                   <h5>International Women's Day</h5>
                   <p>Special assembly planned</p>
@@ -919,7 +925,7 @@
               margin: 20px 0;
             "
           >
-            <h4 style="color: var(--primary-blue); margin-bottom: 15px">
+            <h4 style="color: var(--brand-primary); margin-bottom: 15px">
               Key Messages:
             </h4>
             <ul style="padding-left: 20px; color: var(--text-medium)">
@@ -950,3 +956,11 @@
     <script src="../js/main.js"></script>
   </body>
 </html>
+
+
+
+
+
+
+
+

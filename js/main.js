@@ -1,5 +1,5 @@
 /**
- * Hill-Top Academy International
+ * Discipline Child International School
  * Premium Cinematic Animations with GSAP & ScrollTrigger
  */
 
@@ -641,7 +641,7 @@ function initFullscreenDrawer() {
     // Reset to first slide and start carousel
     currentSlide = 0;
     showSlide(0);
-    if (drawerCaption) drawerCaption.textContent = 'Welcome to Hill-Top Academy';
+    if (drawerCaption) drawerCaption.textContent = 'Welcome to Discipline Child International School';
     startCarousel();
 
     // Stagger animate links
@@ -931,3 +931,4 @@ function staggerAnimation(elements, className, delay = 80) {
     }, index * delay);
   });
 }
+
